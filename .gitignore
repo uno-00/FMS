@@ -1,0 +1,25 @@
+# Secrets and local credentials
+config.ini
+**/config.ini
+token.txt
+remember_me.txt
+settings.ini
+last_report_values.json
+
+# Build output and binaries
+build/
+dist/
+__pycache__/
+*.pyc
+*.exe
+*.msi
+
+# Large or private media and data
+local_videos/
+*.mp4
+face_recognizer.yml
+label_map.json
+
+# Logs
+update_log.txt
+upload_log.txt
